@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PathVQA downloads and generated vector data
+/data/cache/
+/data/raw/
+/data/processed/
+/outputs/examples/retrieval-review/

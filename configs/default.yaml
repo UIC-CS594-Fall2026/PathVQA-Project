@@ -1,0 +1,16 @@
+dataset:
+  repository: flaviagiammarino/path-vqa
+  cache_dir: data/cache
+  index_split: train
+  streaming: true
+
+embedding:
+  model_id: vinid/plip
+  batch_size: 32
+  device: auto
+
+vector_store:
+  persist_directory: data/processed/chroma
+  image_collection: pathvqa_images
+  text_collection: pathvqa_text
+  distance_metric: l2

@@ -32,6 +32,60 @@ Repository: https://github.com/pathologyfoundation/plip
 
 These resources are recommended starting points. The implementation design and evaluation methodology should be documented by each team.
 
+## Implemented So Far
+
+- PathVQA is loaded from Hugging Face using the configured split.
+- PLIP creates image embeddings and embeddings for each question-and-answer pair.
+- Image and text vectors are stored in separate persistent Chroma collections, using the configured L2 distance metric.
+- Repeated images are deduplicated by hashing their decoded RGB pixels; image metadata links each image to its QA example IDs.
+- The default index split is `train`, and dataset loading is configured for streaming.
+
+## Setup and Build the Index
+
+Install the project dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Build both collections:
+
+```bash
+python -m scripts.build_index
+```
+
+The script reads settings from `configs/default.yaml`. Use `--config PATH` to provide another config file, or `--limit N` to build a small index in empty collections for a smoke test.
+
+Search the question-and-answer collection with text:
+
+```bash
+python -m scripts.query --text "What does this image show?" --top-k 5
+```
+
+Search the image collection with an image file:
+
+```bash
+python -m scripts.query --image path/to/pathology-image.jpg --top-k 5
+```
+
+Use `--split train` to filter results by split. Chroma reports L2 distances, where smaller values indicate closer vectors.
+
+## Qualitative Retrieval Review
+
+Generate a visual review of every example in the held-out test split:
+
+```bash
+python -m scripts.evaluate_retrieval --split test --top-k 5
+```
+
+Open `outputs/examples/retrieval-review/index.html` in a browser to inspect each test question and reference answer, its text-retrieval neighbors, and the query/retrieved image thumbnails. Text searches use the question only; the reference answer is displayed for review and is not part of the query. The test examples are never added to Chroma. Use `--limit N` for a small smoke run; omit it to process the full split. Generated review files are local outputs and are not tracked by Git.
+
+Run the unit tests with:
+
+```bash
+python -m pytest -q tests
+```
+
 ## Project Documentation
 
 Each team should update this README with:
