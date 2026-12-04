@@ -14,14 +14,8 @@ Claude Opus was used for concept explanations, design discussions, debugging, re
 
 ## Usage Summary
 
-| Month | Area | What the AI did | Files affected | How I verified / modified it |
-|---|---|---|---|---|
-| Oct | Planning and design | Discussed options and trade-offs (dataset split, deduplication, captions, retrieval conditions, prompt, evaluation metrics) | None | I made the design choices; recorded in the project plan |
-| Nov | Concepts | Explained embeddings, PLIP, cosine similarity, HNSW and IVF and their parameters (M, efConstruction, efSearch, nlist, nprobe), RRF fusion, McNemar test | None | Worked through each step's explanation before moving on |
-| Nov | Code | Reorganized the notebook into the script pipeline (`main.py`, `src/`), added the IVF comparison, explained each step | `main.py`, `src/*.py` | Ran the full pipeline locally; results matched the notebook |
-| Nov | Debugging | Diagnosed the macOS crash from PyTorch and FAISS loading two copies of OpenMP (fixed by running each step in its own process) | `main.py` | Reran the pipeline end to end |
-| Nov | Results and documentation | Helped interpret results and drafted/edited the README | `README.md` | Checked every number against my output files |
-| Dec | Code | Added the lenient score and synonym table, and the scaling-study scripts | `src/scoring.py`, `configs/answer_synonyms.json`, `src/embed_large.py`, `src/index_scaling.py` | Ran them on my machine and checked the outputs |
-| Dec | Git and setup | Explained cloning, tagging, committing and `.gitignore` | `.gitignore` | I ran all git commands myself |
-| Dec | Results and documentation | Interpreted the new results and shortened the README | `README.md`, `AI_USAGE.md` | Reviewed the final wording |
-
+| Month | What the AI did | Files affected | How I verified / modified it |
+|---|---|---|---|
+| Oct | Discussed design options and trade-offs: dataset split, deduplication, captions, retrieval conditions, prompt and evaluation metrics | None | I made the design choices; recorded in the project plan |
+| Nov | Explained the concepts (embeddings, PLIP, cosine similarity, HNSW and IVF parameters, RRF fusion, McNemar test); reorganized the notebook into the script pipeline and added the IVF comparison; diagnosed the macOS PyTorch/FAISS crash; helped interpret results and draft the README | `main.py`, `src/*.py`, `README.md` | Worked through each step's explanation, ran the full pipeline locally, and checked results against the notebook and my output files |
+| Dec | Added the lenient score, synonym table and scaling-study scripts; explained git setup; interpreted the new results and updated the README | `src/scoring.py`, `src/embed_large.py`, `src/index_scaling.py`, `configs/answer_synonyms.json`, `.gitignore`, `README.md`, `AI_USAGE.md` | Ran the code on my machine, checked the outputs, ran all git commands myself, and reviewed the final wording |
