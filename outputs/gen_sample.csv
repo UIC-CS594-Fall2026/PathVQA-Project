@@ -1,0 +1,301 @@
+test_idx,test_id,question,answer,qtype,generic,q_emb_idx,qid
+357,e14a9a560462be846a9d5f27024a6c09,is hematologic present?,yes,yes/no,True,1762,0
+32,adfe6ee8c17392ad5efb0f846f4ffe58,"does mesothelioma show hand, gunshot entrance wound, intermediate range, powder burns freckling?",no,yes/no,False,576,1
+204,03a79b622197b30b5d5390d3d603ca4d,does granulomata slide show typical gangrene?,no,yes/no,False,445,2
+524,c27dddbcb569e33ad64dc0518777ecc1,does polycystic disease show gout?,no,yes/no,False,688,3
+752,224cfb3680bcd786500a30aab67c1f88,does the injurious stimulus illustrate the invasion of breast stroma and fat by nests and cords of tumor cells?,no,yes/no,False,811,4
+72,3f71585585318c6249c7c2bf36b5670d,does carcinomatosis show foam cell?,no,yes/no,False,341,5
+738,bdb86fd16511336ef9fbbbb4d7e3f467,"does this image show kidney, renal papillary necrosis, acute?",yes,yes/no,False,1099,6
+122,174b467b25dcca79e3be38df0a38c543,is cardiovascular present?,yes,yes/no,True,1646,7
+505,6a5b56b64850200039bf93a1feb57fdf,is joints present?,yes,yes/no,True,1801,8
+460,5060c1f6b988208c5d3ce176d9d0415f,"does cryptosporidia show lymph nodes, nodular sclerosing hodgkins disease?",no,yes/no,False,386,9
+525,77082808f417244e0c3b84fdf9ed53e0,is joints present?,yes,yes/no,True,1801,10
+363,f8951ef61c25649397bc567a05b02512,is hematologic present?,yes,yes/no,True,1762,11
+458,f27f67fa866466438d186085286abe21,"does side show lymph nodes, nodular sclerosing hodgkins disease?",no,yes/no,False,740,12
+200,46eeb779146772f118c6f90dd532937f,is adrenal present?,yes,yes/no,True,1582,13
+612,96dfcb0a4e56f196d73a3bdff10b60d5,is cranial artery present?,no,yes/no,False,1685,14
+266,63b8d751e25ef8ab831fca2127356201,is female reproductive present?,yes,yes/no,True,1729,15
+714,02925c8ea06192224fb294265ebf1b74,does sebaceous cyst show skin?,no,yes/no,False,723,16
+222,cc9ff2348f6464ca47c8bd571de8df43,are extremities present?,yes,yes/no,True,29,17
+398,1bcda1562a7a57bbb5cd03d484db503a,"does this image show liver, early chronic passive congestion?",yes,yes/no,False,1120,18
+528,b88a4b76389b00ae54d9128923179981,does these end components of chromosome have a pentagonal or doughnut profile?,no,yes/no,False,864,19
+308,35d51b48c4e5e4887109e69bdfac5b9c,does this image show good example can tell even at this what the tumor is?,yes,yes/no,False,1031,20
+358,ef9fdde02e46d44e0f090e337bb1d5aa,is the superior vena cava invaded by the tumor?,yes,yes/no,False,2098,21
+34,16774083e717a573f203e57ed94c7c19,do a barely seen vascular mass extruding from occipital region of skull arms and legs appear too short has six digits?,yes,yes/no,False,163,22
+78,283af6ab0678179af83c5f804184244e,is siamese twins present?,no,yes/no,False,2003,23
+347,2cd0a289a1baccc87775d7a309ae8683,is hematologic present?,yes,yes/no,True,1762,24
+441,8fd173c46059bdb5afff26f8e7e264fb,is hepatobiliary present?,yes,yes/no,True,1770,25
+557,aa4986d8addcdfb585edb6dd0419b36b,"does this great toe show brain, herpes encephalitis?",no,yes/no,False,870,26
+169,0ec9e11dff4e7a231d73de8b5225d6e5,does pituitary show fixed tissue nice close-up view of cortical nodules?,no,yes/no,False,680,27
+563,9bcb3d527784f195b7bb784d5448a103,is nervous present?,yes,yes/no,True,1892,28
+24,f34da7d478a697b44af2f3a024d0af73,is abdomen present?,yes,yes/no,True,1564,29
+367,b3620653313b0b52ca48751e6d226f32,is hematologic present?,yes,yes/no,True,1762,30
+321,081021ac885f90674da0d5baa8177cbf,is granulosa cell tumor easily seen?,no,yes/no,False,1756,31
+168,f141b894a54c88a09a5c8702f7c4be55,does this image show fixed tissue hemorrhage hematoma in left adrenal of premature 30 week gestation gram infant lesion had ruptured causing 20 ml hemoperitoneum unusual lesion?,yes,yes/no,False,1015,32
+509,fe241dbab6876061b6d9f54e864f63ea,does this image show collapsed vertebral body with obvious gray tumor tissue adjacent?,yes,yes/no,False,959,33
+9,1c0038e171ba0400e90ef23def9277d7,is the end of the long bone expanded in the region of epiphysis?,yes,yes/no,False,2065,34
+177,1ad952a8841f37e5408d9a7a0d56ad21,does this section show hashimoto 's thyroiditis?,no,yes/no,False,1370,35
+332,e26e232d6b885acd5126bcd81d9c5df0,does this image show right side atresia left was patent hemisection of nose?,yes,yes/no,False,1245,36
+63,aa091c4f631a6218d546ce8f28d1f822,does this image show amyloidosis?,yes,yes/no,False,890,37
+65,fccb7da7cd2ffa74470d1f69e0856025,is capillary present?,yes,yes/no,False,1639,38
+619,bc9cecbee558b2e5cd4651dc09e4d84d,is all the fat necrosis present?,no,yes/no,False,1584,39
+776,6065230b7dd74e3023336db7d7cf2b86,does electron microscopy show koilocytes having abundant vacuolated cytoplasm and nuclear enlargement?,no,yes/no,False,401,40
+356,44e6ec62ecdb8831529ca247cbf19bbf,is hematologic present?,yes,yes/no,True,1762,41
+411,ab04ad820992c2fa0940cb4df44954d2,is meningioma present?,no,yes/no,False,1850,42
+109,fedea4a66176b8b1e5c303e6065dbb4c,"does an opened peritoneal cavity cause by fibrous band strangulation show heart, fibrosis, chronic rheumatic heart disease?",no,yes/no,False,278,43
+745,bfe5aed4b736c214270ed89f3c3421d3,does this image show kidneys in situ with other organs removed dramatic demonstration of size of kidneys?,yes,yes/no,False,1101,44
+716,23a89ac7ad663818a35ed3ec3b4425a8,"does metastatic neuroblastoma show skin, petechial hemorrhages from patient with meningococcemia?",no,yes/no,False,581,45
+801,0b73828d97cba880a7f89033811b62cf,is onsumption of tobacco in india also seen in the wall?,no,yes/no,False,1915,46
+380,89622e347c394df9311ad6785f8bfe38,does hilar cell tumor show organisms are easily evident?,no,yes/no,False,473,47
+75,b38b06c919ea5aaa045af9321b65549e,"does spina bifida show chagas disease, acute, trypanasoma cruzi?",no,yes/no,False,752,48
+497,f5a5ddb15fd34111bd0cffcc16bf6d64,is myelomonocytic leukemia present?,no,yes/no,False,1885,49
+390,819f0b3085751e39bda6bdf611a9e03e,is autopsy present?,no,yes/no,False,1617,50
+358,ef9fdde02e46d44e0f090e337bb1d5aa,is ovary invaded by the tumor?,no,yes/no,False,1925,51
+73,19bbe118d606bef1a75a85b762f77198,is the pattern of staining of anti-centromere antibodies evident?,no,yes/no,False,2090,52
+598,2b1af194bcbc2893ea67364d6116c412,does this image show pemphigus vulgaris?,yes,yes/no,False,1220,53
+81,41944a9bd98facb977e4a724e3bfc9c9,does the surrounding lung show an irreversibly sickled cell in the center?,no,yes/no,False,850,54
+668,fa65ee0d5461be583653c357e525d1dc,"does this image show lung, bronchitis and oxygen toxicity with hyaline membranes?",yes,yes/no,False,1126,55
+561,49666235533168aad9425b2e53408791,is nervous present?,yes,yes/no,True,1892,56
+20,df5acd5bb6f09582039241ed3ad21065,is omphalocele present?,no,yes/no,False,1914,57
+332,e26e232d6b885acd5126bcd81d9c5df0,is teeth present?,no,yes/no,False,2037,58
+69,8e88617480e6ec960e1d45ca332f949d,is capillary present?,yes,yes/no,False,1639,59
+302,9597202ce4c37cfedacea9272346ba26,"does silver show oral dysplasia, neu?",no,yes/no,False,742,60
+181,7e24603980cadfdda61e542588597d9a,does capillary show hashimoto 's thyroiditis?,no,yes/no,False,334,61
+500,d52e8ff59dce47d0d999e1d468a7e07e,is joints present?,yes,yes/no,True,1801,62
+159,6fb598b849155b9dbd55c6ae88e616b2,does fibrinous peritonitis show adrenal phaeochromocytoma?,no,yes/no,False,422,63
+318,fce19add9969f38fc84825b87e28a984,is hemochromatosis present?,no,yes/no,False,1765,64
+286,b0acc250b7547540a89217a77e543cf5,is anomalous origin present?,no,yes/no,False,1601,65
+326,069f9d58a3eeb876d727f33f947a3590,is malformed base present?,yes,yes/no,False,1836,66
+625,02a9c62749f2625c83e673e48d414b72,is oral present?,yes,yes/no,True,1921,67
+65,fccb7da7cd2ffa74470d1f69e0856025,is this image present?,no,yes/no,False,2139,68
+285,620219f3faab4d64b7101a56d24333e6,"does close-up of lesion show colon, amebic colitis?",no,yes/no,False,369,69
+788,48139920f95c4e60c230ac40bdba9e2b,is there narrowing of the lumen of coronary due to fully developed atheromatous plaque which has dystrophic calcification in its core?,yes,yes/no,False,2122,70
+520,fa80c94b611369b3843d742e0a2d5873,is muscle present?,yes,yes/no,False,1880,71
+45,2cee54271865c5d4c1dce1a5219a5463,is slices of liver and spleen typical tuberculous exudate is present on capsule of liver and spleen present?,no,yes/no,False,2013,72
+529,318a7a8b38d45325584cdb21bd9e65fd,is joints present?,yes,yes/no,True,1801,73
+408,92916a4bafd0511323a2f50d351d9fdb,does apoptosis consist of condensation of nuclear chromatin and fragmentation of the cell into membrane-bound apoptotic bodies which are engulfed by macrophages?,yes,yes/no,False,293,74
+270,cfd55564003a14f6a53e4c9f11ae6064,is a fibrous capsule seen?,yes,yes/no,False,1552,75
+579,768682fc77c2ef8fdcf488d7738903e1,does feet show typical nodule cause not known at this time?,no,yes/no,False,417,76
+530,8ff6d1d171d9b6d1022448dd553b5b23,is joints present?,yes,yes/no,True,1801,77
+374,a6f2d7ed72342d69a2b1a7a6879eb666,is nodule present?,no,yes/no,False,1903,78
+128,d57383d5d046b66d12eab4ae7ed6e884,is intraductal papillomatosis with apocrine metaplasia present?,no,yes/no,False,1794,79
+6,93be981df4c4f74e865ebaf446eb4bcd,is there beginning of reactive woven bone formation by the periosteum?,yes,yes/no,False,2112,80
+475,8eebd63dc0124160626da6dbde4e4a00,is prostate present?,yes,yes/no,True,1969,81
+197,6a556ff8a5447306e7a330969660cc77,is aorta present?,no,yes/no,False,1605,82
+811,d88f1106699bd551ca27196e456880e5,"was the extensive subcutaneous fibrosis present in other areas within this wilms tumor, characterized by cells with hyperchromatic, pleomorphic nuclei, and an abnormal mitosis center of field?",no,yes/no,False,2211,83
+247,8edb14cf27e8100e452571c7d0ed9828,does this image show close-up of cut surface of cervical myoma which is shown in relation to cervix and vagina?,yes,yes/no,False,947,84
+62,6f17a3593ff8c6179c6c61c7e778b511,is slide present?,no,yes/no,False,2014,85
+487,13b83688656671ab9e50ff1adc8cb07b,is testicle present?,yes,yes/no,False,2039,86
+424,3494ccf2308e2081187cf88d1b8d573d,is hemorrhage associated with placental abruption present?,no,yes/no,False,1766,87
+500,d52e8ff59dce47d0d999e1d468a7e07e,is this image shows wrights typical present?,no,yes/no,False,2141,88
+746,fbaada1829bd9b2fbb51e49d9f3c14dd,is immunostain for growth hormone present?,no,yes/no,False,1781,89
+330,74eaf70b094b7e630ff3c41b8d07927e,is basilar skull fracture present?,yes,yes/no,False,1619,90
+25,51a87c22d27b1d786f197eef06368b60,are the left ventricle and left atrium shown on the right in this four-chamber view of the heart?,yes,yes/no,False,101,91
+9,1c0038e171ba0400e90ef23def9277d7,"does sectioned surface show circumscribed, dark tan, haemorrhagic and necrotic tumour?",yes,yes/no,False,725,92
+780,b6035920b70b59cb0397902b6116f3a3,do left side lose their cell membrane further during passage through the spleen?,no,yes/no,False,181,93
+123,ca351aa3bc713a4d79b4dbe573a1d85d,is polycystic disease present?,no,yes/no,False,1960,94
+299,c561c4a053314451aa2015ad6bdd64c3,is close-up of lesion present?,no,yes/no,False,1669,95
+346,b9df4fd06bfebacf4e5467804d96f4f9,is hemorrhage in newborn present?,no,yes/no,False,1767,96
+526,cc022a35064f312687829679b53cd6f5,does this image show gout?,yes,yes/no,False,1036,97
+578,0894403f08c5f3b3776ba18f7ce41175,does gangrene toe in infant stain gram negative bacteria?,no,yes/no,False,432,98
+241,68e5aa0169782edd3f21a0ad7f8365f5,does this image show necrotic central mass with thin fibrous capsule not all that typical 91yo?,yes,yes/no,False,1165,99
+227,dcedf01f7ada6f13b204abd0e3bc8c97,is the gallbladder mucosa infiltrated by chronic inflammatory cells?,yes,yes/no,False,2072,100
+292,77ec315fe7d8dec600f267cfaf63fafd,"does this image show esophagus, herpes, ulcers?",yes,yes/no,False,994,101
+687,08faef99af003c07a959736d39e3a1e5,does amyloid represent cell cycle for labile cells?,no,yes/no,False,274,102
+50,31b96ae8a7416be35e1481b4860c2428,does sacrococcygeal teratoma show hemolytic disease of newborn?,no,yes/no,False,720,103
+21,29d56223e53499ae65d2b1264f961684,is tuberculous peritonitis present?,no,yes/no,False,2165,104
+766,20023dea27740f00c849b2433fb310f4,"does bone, skull show squamous metaplasia, renal pelvis due to nephrolithiasis?",no,yes/no,False,324,105
+172,1da4062646a45296618a76bcbd9f80b4,is photo bloody?,yes,yes/no,False,1946,106
+133,54cf973f1be036fcafe3e4dab3b69c54,does papillary intraductal adenocarcinoma show vasculitis?,no,yes/no,False,661,107
+55,3c8e5c6e763b51aa805c40013d5e178b,does this image show normal breast?,yes,yes/no,False,1177,108
+220,4b3e134f3510a34a8aa20e573eaedb77,is normal immature infant present?,no,yes/no,False,1905,109
+215,e0f5025d504d345a219298f1955f825e,are trophic changes present?,no,yes/no,False,135,110
+187,2ee7560002c38490f12bb98a058da977,does angiogram show parathyroid adenoma?,no,yes/no,False,285,111
+581,bd254416d9735de04fe0657c9683657e,is atypical appearing immunoblastic cells near splenic arteriole man present?,no,yes/no,False,1616,112
+119,0a9552e5314de31c87790266e3583308,is chest and abdomen slide present?,no,yes/no,False,1659,113
+170,824c3ef6da18b6afa466fd11338d031f,does myocardium show fixed tissue but good color gland not recognizable as such?,no,yes/no,False,605,114
+43,05aaa58dffda510b63752955dc188c56,is siamese twins present?,yes,yes/no,False,2003,115
+598,2b1af194bcbc2893ea67364d6116c412,is umbilical cord present?,no,yes/no,False,2171,116
+748,7321ce16135d34919da2bce6d7660915,does digital infarcts bacterial endocarditis show cut surface?,no,yes/no,False,396,117
+329,64dcdd810aafaab452451f8df7258dad,does this image show opened scalp to show small cranium inside of boggy edematous scalp?,yes,yes/no,False,1197,118
+827,2a42d7470d45a0cfd8911a91eabd299e,does the breast show a tumour extending up to nipple and areola?,yes,yes/no,False,787,119
+116,01e533b9246e0721c030864fceb01765,is coronary artery present?,no,yes/no,False,1682,120
+371,8b57cd94e3cc76848446fbd309fe3eef,is thymoma present?,yes,yes/no,False,2158,121
+169,0ec9e11dff4e7a231d73de8b5225d6e5,is adrenal present?,yes,yes/no,True,1582,122
+241,68e5aa0169782edd3f21a0ad7f8365f5,is natural color present?,no,yes/no,False,1889,123
+47,b7b6e607bae9270f9095c37d4a09d7fe,is liver present?,no,yes/no,True,1819,124
+398,1bcda1562a7a57bbb5cd03d484db503a,is close-up excellent example of interosseous muscle atrophy present?,no,yes/no,False,1668,125
+400,42c7303c6b6a2a72c6f4a28a6b5d6984,"does this image show liver, cholestasis and cirrhosis in a patient with cystic fibrosis?",yes,yes/no,False,1117,126
+570,3bed4b4f3f3f510338efb9ff7757cc46,is esophagus present?,no,yes/no,False,1714,127
+319,cba266a70395d8ae246097c243129494,does this image show med alcian blue with apparently eosin counterstain enlarged villus with many macrophages source?,yes,yes/no,False,1154,128
+101,c2b237fc4943f58d7d90a3723a50da14,is tuberculosis present?,no,yes/no,True,2164,129
+571,a1e6a0b744e0535d946ee1ace49cb52e,are the amyloid deposits seen mainly in the glomerular capillary tuft?,yes,yes/no,False,83,130
+644,e1801417ac7122032306386762430277,does postpartum show acute pancreatitis?,no,yes/no,False,691,131
+107,8ed7093ad967495f4b83ceae56408040,is marfans syndrome present?,no,yes/no,False,1843,132
+729,754530206338765b256e4025620f3431,does hilar cell tumor show excellent showing lesion just beneath epidermis with pigmented and non-pigmented cells?,no,yes/no,False,472,133
+419,0db57eed94c06d656ce9fe5b8c913fdc,is hepatobiliary present?,yes,yes/no,True,1770,134
+88,d6ef6a9daf02cd3541d6cd191702f832,does a peripheral blood smear show a hyper-segmented neutrophil with a six-lobed nucleus?,yes,yes/no,False,245,135
+800,ac26104750694c43adaa4a2c9ed97128,do the squamous cells show superficial invasive islands of malignant cells in the subepithelial soft tissues?,no,yes/no,False,223,136
+352,71066a7eba23cd09935378928117488a,is fracture present?,no,yes/no,False,1740,137
+220,4b3e134f3510a34a8aa20e573eaedb77,does this image show childs hands with obvious clubbing?,yes,yes/no,False,939,138
+193,b04bdb96180f6354fcfa80d78380de75,does epithelial crowding produce a serrated architecture when glands are cut in cross-section?,yes,yes/no,False,404,139
+777,42b28e52fb9f4671e48a77050ab794e5,"are there large number of malignant cells scattered singly or in small clusters having characteristic cytoplasmic vacuoles, nuclear hyperchromasia and prominent nucleoli?",yes,yes/no,False,131,140
+550,5d025e76e363d2a1f71b61a2ecf1172a,"does metastatic melanoma show brain, cryptococcal meningitis?",no,yes/no,False,580,141
+618,4badcae39095ce787959f4ce4fa8cb7e,does hepatobiliary show traumatic ulcer?,no,yes/no,False,468,142
+415,82a19a2220dd4520265aae0ec981d7ca,is liver present?,yes,yes/no,True,1819,143
+272,3e816818ee54658093244f5f5339eef0,does this image show lymphocytic infiltrate on peritoneal surface?,yes,yes/no,False,1150,144
+65,fccb7da7cd2ffa74470d1f69e0856025,is vasculature present?,yes,yes/no,True,2177,145
+172,1da4062646a45296618a76bcbd9f80b4,does this image show close-up tumor is shown well?,yes,yes/no,False,952,146
+8,39d9dc318c8f24fb6508339949b050d4,is the bone expanded externally due to a gelatinous tumour?,yes,yes/no,False,2056,147
+37,dc193fa2f96244a2b318495e3e2a0efb,"are the commissures not fused, as in rheumatic aortic valve stenosis?",yes,yes/no,False,92,148
+310,7a455ca1b96f6a505d9086dedba72955,is inflamed exocervix present?,no,yes/no,False,1788,149
+220,4b3e134f3510a34a8aa20e573eaedb77,what does this image show?,childs hands with obvious clubbing,open,True,2424,150
+296,094bca8f13cdfcb0807386959026cdf0,how is diffuse hyperplasia of the adrenal gland contrasted?,with a normal adrenal gland,open,False,1485,151
+257,b3f997da22cda2783f905a25b85f113b,what does the coarsely nodular gland contain?,areas of fibrosis and cystic change,open,False,2395,152
+8,39d9dc318c8f24fb6508339949b050d4,what shows lobulated mass with bluish cartilaginous hue infiltrating the soft tissues?,sectioned surface,open,False,2743,153
+30,e4c32d7cccee318ea177df3d8cc5ddc9,why does this image show gram negative septicemia?,due to scalp electrode in a neonate,open,False,2841,154
+93,7fe5fbf28e2b051bc4868a794df8822d,what does this image show?,heart,open,True,2424,155
+533,187820ac7f242d00e1ced2f4619da8b3,what does this image show?,typical lesion case associated with widespread vasculitis,open,True,2424,156
+64,ca90ba0e2a2d7fcba2965c00dd2156bf,what is present?,vasculature,open,True,2576,157
+313,2092d80605429fc702fe4722b16c29f4,what were grossly hemorrhagic and shrunken at autopsy?,the adrenal glands,open,False,2793,158
+166,410ca75e7b10428e133a6bf64f500af9,"what had metastases to lungs, pleura, liver and regional nodes?",carcinoma,open,False,2446,159
+228,263b709dea3f79929b584fb32d266926,what is present?,gangrene,open,True,2576,160
+554,7ae7ee24efde3daad14eb1beebdd2ef2,what show birefringence?,the congophilic areas,open,False,2697,161
+660,719526c47e7602b5d54e265de402e4be,what do renal tubules and glomeruli show?,typical coagulative necrosis,open,False,2345,162
+343,a61b91d919b90a92f16369e6efe6aa0d,what is present?,eye,open,True,2576,163
+696,499bf9648be0b8ae4a8d5405e46da129,what is present?,respiratory,open,True,2576,164
+413,ea4dc48c3d0d2a539b7a0b431458d45d,what is present?,hepatobiliary,open,True,2576,165
+129,2ac199ca631fa80827967d9221f6de45,what is present?,cardiovascular,open,True,2576,166
+667,4ddbdf7d1e7d1020f42e6c730f3c85db,what is present?,respiratory,open,True,2576,167
+688,09a2451ebaa7ae13cabb20b70fd23515,what is present?,respiratory,open,True,2576,168
+693,320ff4dc9abdd899eb208d28e3b04432,what does this image show?,lung,open,True,2424,169
+787,ac141a07ec5ac93e53561a9567c02ae5,where is diagrammatic representation of three forms of arteriolosclerosis seen?,in hypertension,open,False,2811,170
+807,ebb91e8ae57bda6d41bd1df2fff55537,what shows caseating epithelioid cell granulomas in the intestinal wall?,microscopy of intestine,open,False,2722,171
+539,98ed0fe91a62cc660dfdc7007747a81a,what does this image show?,x-ray infant t12 lesion,open,True,2424,172
+113,12cdbac4cd70692ecace45caecd43ea7,what is present?,cardiovascular,open,True,2576,173
+599,8b3983a6c2cbb85e00c067bfae92cce7,where is this?,oral,open,True,2833,174
+592,56f1b6809983a9b52e842a3e204adb3c,what is present?,hypopharynx,open,True,2576,175
+306,cd6add2dec8915b9d3b5df16b3456193,where is this from?,gastrointestinal system,open,True,2828,176
+269,86a2859cc0392355cad070e3d2e47995,what is present?,uterus,open,True,2576,177
+587,d7745f656194aa9226c5dce4f587c074,what is present?,larynx,open,True,2576,178
+64,ca90ba0e2a2d7fcba2965c00dd2156bf,what is present?,cardiovascular,open,True,2576,179
+205,6c9011d1c4360e2095c9b20947a86f99,what are present?,extremities,open,True,2268,180
+91,2ef93069d34536a12133f5c1b79cd675,where is this?,heart,open,True,2833,181
+70,7329d1f3f61e49848b10ee720d5297fd,what is present?,cardiovascular,open,True,2576,182
+172,1da4062646a45296618a76bcbd9f80b4,what is present?,adrenal,open,True,2576,183
+310,7a455ca1b96f6a505d9086dedba72955,what is present?,metastatic carcinoma,open,True,2576,184
+432,f506ad0f5b30216238887dd29f3418e8,what is present?,hepatobiliary,open,True,2576,185
+264,c9975b418952ed7f157fc14ecfd71328,what is present?,female reproductive,open,True,2576,186
+313,2092d80605429fc702fe4722b16c29f4,what is discernible in this photomicrograph?,little residual cortical architecture,open,False,2528,187
+379,84a1f9674a284410021b0161a45264b4,what is due to the presence of melanin?,the dark color of the tumor nodules,open,False,2530,188
+363,f8951ef61c25649397bc567a05b02512,where is this part in?,spleen,open,True,2832,189
+60,00f6c82dc5f1613408dfc09901e48169,where is this area in the body?,breast,open,True,2826,190
+435,99f1b933225b52604b099740b038630f,where is the dead cell seen?,in singles,open,False,2820,191
+754,a8192851b1301d4a8477034942ced2e2,"why does this image show kidney, thickened and hyalinized basement membranes?",due to diabetes mellitus pas,open,False,2842,192
+588,fd0c3fdc15931d00d922192e266e83ad,where is this?,oral,open,True,2833,193
+273,9d831b692fa277c1a04de238a9f19a9b,what is present?,gastrointestinal,open,True,2576,194
+239,afcf512a82d3c0f624144fd63c444671,what is present?,benign cystic teratoma,open,True,2576,195
+748,7321ce16135d34919da2bce6d7660915,what is present?,kidney,open,True,2576,196
+43,05aaa58dffda510b63752955dc188c56,what is present?,siamese twins,open,True,2576,197
+276,e25e5b964f3870f7a07d87b0b24c582b,what is present?,gastrointestinal,open,True,2576,198
+683,188e0f9cb22663526a00360fdda1bd26,where is this?,lung,open,True,2833,199
+664,741b836f240e802290a15d0c528ffaef,where is this?,lung,open,True,2833,200
+175,5082b0f41a1710eaa5552198ca6fd56d,what does this image show?,pituitary,open,True,2424,201
+666,65558c8516a71c6d344e01f05e99c0dc,what does this image show?,breast cancer metastasis to lung,open,True,2424,202
+105,52def009cd055dd013f09d9a6c0c987a,what is present?,cardiovascular,open,True,2576,203
+28,da6f222102f1f94a35f8e045e5e65e63,what is present?,metastatic carcinoma,open,True,2576,204
+501,4dccd85087ab232cc6a3a9f9a4495583,how is sectioned femur lesion distal end example?,excellent,open,False,1502,205
+26,18d849745237951e35c83692300e878d,what shows cut surface with fish flesh appearance and extensive necrosis very good for illustrating appearance of a sarcoma?,this section showing liver tumor mass in hilar area tumor,open,False,2734,206
+426,bad371cb05fafa2275005e037538b2d5,what is present?,liver,open,True,2576,207
+34,16774083e717a573f203e57ed94c7c19,what is present of kidneys?,polycystic disease,open,False,2575,208
+827,2a42d7470d45a0cfd8911a91eabd299e,what shows a tumour extending up to nipple and areola?,breast,open,False,2713,209
+707,4ef7a8aa4cbaad9b68157f5f86e5747d,what is this it looks like?,sure what,open,False,2644,210
+431,b32397d2ac8d5a1b9ac74a75f6a7ede9,what is present?,liver,open,True,2576,211
+44,ca8c837288c94cb5827f280f927e8fe4,what does this image show?,lateral view of head typical example,open,True,2424,212
+200,46eeb779146772f118c6f90dd532937f,what is present?,metastatic carcinoma,open,True,2576,213
+296,094bca8f13cdfcb0807386959026cdf0,what is diffuse hyperplasia of the adrenal gland contrasted with?,a normal adrenal gland,open,False,2526,214
+235,1b9f53b8dfb9fecfa57cee886b01153b,what is present?,mixed mesodermal tumor,open,True,2576,215
+624,cbe72697252924c686a3e1f1b444c898,what is present?,oral,open,True,2576,216
+177,1ad952a8841f37e5408d9a7a0d56ad21,where is this part in the figure?,endocrine system,open,True,2831,217
+191,bbae261f066f6ee5a73bb7fc8769ad1e,what is present?,endocrine,open,True,2576,218
+6,93be981df4c4f74e865ebaf446eb4bcd,what begins as a focus of microabscess in a vascular loop in the marrow which expands to stimulate?,process,open,False,2311,219
+60,00f6c82dc5f1613408dfc09901e48169,what is present?,metastatic carcinoma,open,True,2576,220
+387,cfe7990d97401a7aa8b1c5c1511a4184,"what is characterized by vasodilation, congestion, and edema?",the immediate reaction,open,False,2503,221
+216,5145a78098b9c191caee39bbb1139e68,"what is entrapped in a dense, onion-skin concentric scar?",a bile duct undergoing degeneration,open,False,2534,222
+74,ff7b9509ee27a72010d72cb684bd253c,how does this image show intimal smooth muscle cells?,with lipid in cytoplasm and precipitated lipid in interstitial space,open,False,1460,223
+545,aeb7b0fead1b48996eafffe456f1b075,what does this image show?,wernicke 's encephalopathy,open,True,2424,224
+604,a1aa566f5569e745c613bbf028575131,what does this image show?,incisive canal cyst nasopalatien duct cyst,open,True,2424,225
+72,3f71585585318c6249c7c2bf36b5670d,what is present?,cardiovascular,open,True,2576,226
+65,fccb7da7cd2ffa74470d1f69e0856025,what is present?,cardiovascular,open,True,2576,227
+779,92e5b25b6d36daa8460f4db8d7a65f57,what is there?,moderate microcytosis and hypochromia,open,False,2642,228
+9,1c0038e171ba0400e90ef23def9277d7,what is expanded in the region of epiphysis?,end of the long bone,open,False,2538,229
+353,07f8a962955a0b1ee50ca82f1abeb48d,what is a thymus?,this,open,False,2480,230
+96,729c9b53d12a66f3372f84534aa6ae02,what is present?,vasculature,open,True,2576,231
+312,9ed9f0ac3d179a5db7c6f212aa278d59,what is present?,gastrointestinal,open,True,2576,232
+52,aa5d69babaf4df875bf3679bd5ebadfc,what does this image show?,ulcerations,open,True,2424,233
+69,8e88617480e6ec960e1d45ca332f949d,where is this mage from?,capillary,open,False,2830,234
+412,5f0d34a4bea03d1d613f6ede99232483,what is present?,hepatobiliary,open,True,2576,235
+24,f34da7d478a697b44af2f3a024d0af73,how does opened muscle psoa color large ovoid typical sarcoma?,natural,open,False,1434,236
+511,1899f3aca1cddd8df4da86b9ab3e661d,what is present?,muscle,open,True,2576,237
+569,0a5492dcd839ec46381621be6b2ce7d0,where is this?,nervous,open,True,2833,238
+358,ef9fdde02e46d44e0f090e337bb1d5aa,what is invaded by the tumor?,the superior vena cava,open,False,2553,239
+269,86a2859cc0392355cad070e3d2e47995,where is this from?,female reproductive system,open,True,2828,240
+23,c2ed80efeba31c9403803c4b375eeb8c,what does this image show?,case of peritonitis slide illustrates pus from the peritoneal cavity,open,True,2424,241
+532,6778d9e152e9dd2e89c75ee24cc15636,what is tumor well shown gross?,slide,open,False,2648,242
+301,f773929b4c69b916d910d9d75b3e31f6,what is present?,gastrointestinal,open,True,2576,243
+485,19f4be95e57730f8970455bb0983e1cd,what is present?,malignant lymphoma,open,True,2576,244
+726,5996d78e2175067b89d791e9dbb016eb,what does this image show?,organism,open,True,2424,245
+744,bf2dc6986fa279dbdbad50ee4ac85e14,where is this?,urinary,open,True,2833,246
+74,ff7b9509ee27a72010d72cb684bd253c,what is present?,cardiovascular,open,True,2576,247
+602,0863223aaf221ca84ad0426abbddeab2,where is this?,oral,open,True,2833,248
+258,ae8d1cff14ef5d30da5ca64500ddc069,what does this image show?,cervix,open,True,2424,249
+705,304cf6b8c26065bf64ea1e26698030f2,"what has inflammatory cell infiltrate, newly formed blood vessels and young fibrous tissue in loose matrix?",active granulation tissue,open,False,2456,250
+108,fc3be4b868ae025f3e469c2a9407f548,what does the wall of the artery show with protein deposition and inflammation?,a circumferential bright pink area of necrosis,open,False,2422,251
+468,6c6ca8fc42d97341d2cc0dbafc0dc9bc,what is present?,metastatic carcinoma,open,True,2576,252
+283,45f300e0b209d3065783320fcf509da3,what is delineated from the residual normocellular gland on the upper right in this low-power view?,a solitary hypercellular adenoma,open,False,2524,253
+299,c561c4a053314451aa2015ad6bdd64c3,what is present?,gastrointestinal,open,True,2576,254
+185,9350aff613310e3b90b09209ec866fd0,what does this image show?,pituitary,open,True,2424,255
+98,68ebb8a680b7908a560355184d9efa7d,what does this image show?,heart,open,True,2424,256
+168,f141b894a54c88a09a5c8702f7c4be55,what had adrenal of premature 30 week gestation gram infant lesion ruptured causing hemoperitoneum?,20,open,False,2442,257
+346,b9df4fd06bfebacf4e5467804d96f4f9,where is this part in?,spleen,open,True,2832,258
+559,1d8ef7c39f652e1be8e59825b729be1a,what is present?,nervous,open,True,2576,259
+251,3be7665e4252dd9d34f66c789af2aad3,what is present?,ovary,open,True,2576,260
+192,e2ed43cd60ac8800927d6cf187adcdf9,what is present?,endocrine,open,True,2576,261
+366,eb4a20405f5c1962ddf9ab61dbd81d77,what does this image show?,spleen,open,True,2424,262
+221,bec9d3c28fe714fe09bbedb6d1bb62a3,what replaced most of the right hepatic lobe in a noncirrhotic liver?,neoplasm,open,False,2683,263
+578,0894403f08c5f3b3776ba18f7ce41175,what stain gram negative bacteria?,gram,open,False,2771,264
+160,ea79f3cba675971cbd69848c2295b4d8,what is present?,endocrine,open,True,2576,265
+46,33d250ca05ad76486731412a9d07de2c,what is present?,notochord,open,True,2576,266
+309,a82238ae2dbf8f36820a881d5d169f1a,what does this image show?,tunica propria granulomas,open,True,2424,267
+67,1035f085d9b801935c268e894e8ebb57,what is present?,capillary,open,True,2576,268
+257,b3f997da22cda2783f905a25b85f113b,what contains areas of fibrosis and cystic change?,the coarsely nodular gland,open,False,2320,269
+659,2b44a80f51e623f318d65138e45db52d,what does this image show?,islet cell carcinoma,open,True,2424,270
+246,224c20e42a1e4b531fa17530dc037a29,what is present?,female reproductive,open,True,2576,271
+222,cc9ff2348f6464ca47c8bd571de8df43,what is present?,hand,open,True,2576,272
+153,7bed90fca806deda5cc8cb089f89f955,what shows complete replacement of virtually all glomeruli by blue-staining collagen?,a masson trichrome preparation,open,False,2730,273
+271,30e60e8139c4540b30d80681980a7cee,what is present?,female reproductive,open,True,2576,274
+490,70a6be8d5421fe4d8e4e1a907ed4b618,what does this image show?,chancroid,open,True,2424,275
+735,4d6f0e1bd12dd60cfddec38f4976ccd8,where is this?,urinary,open,True,2833,276
+258,ae8d1cff14ef5d30da5ca64500ddc069,what is present?,female reproductive,open,True,2576,277
+817,53a839225404f4ce82519a2dcf28570c,what do the glomeruli show?,periglomerular fibrosis,open,False,2352,278
+267,e6eb1ba399c7579398e0c015507d18e1,what is present?,sickle cell disease,open,True,2576,279
+101,c2b237fc4943f58d7d90a3723a50da14,"what is congestive heart failure , left?",ventricular dilatation,open,False,2518,280
+197,6a556ff8a5447306e7a330969660cc77,what is present?,thyroid,open,True,2576,281
+689,0442471ff8a5379da66cdf517d182ae9,what is present?,respiratory,open,True,2576,282
+694,59885222b16d06c228b2e96b2b405cb9,where is this?,lung,open,True,2833,283
+792,bb01321a444552a460aff351be5d312b,"what is there, especially around small blood vessels in the interstitium?",patchy myocardial fibrosis,open,False,2641,284
+159,6fb598b849155b9dbd55c6ae88e616b2,what does this image show?,adrenal phaeochromocytoma,open,True,2424,285
+657,f2445cb55acff6cf54ccfb4cdb26f7ac,where is this?,pancreas,open,True,2833,286
+795,4d0c2438535dc50f326750de64054670,what are many thick-walled dilated cavities with?,cartilaginous wall,open,False,2253,287
+215,e0f5025d504d345a219298f1955f825e,what shows clubbing?,this great toe,open,False,2728,288
+763,0bdee3d90f82c6c040128d034bd7738a,where is this?,urinary,open,True,2833,289
+7,02808404cc4120738a9f8c80fe5127b1,what is composed of fibrous plaques?,aorta with mild atherosclerosis,open,False,2511,290
+465,487b71c9f92856b951eadfef636306b8,how is nice example lymphocyte depleted area?,medullary,open,False,1494,291
+248,eae98961856ce4ae10b769499cb39f94,what is present?,female reproductive,open,True,2576,292
+59,d32f1ab7b2b8a7161f2e17b959b8c908,what are seen?,intraductal lesions,open,False,2274,293
+33,f8de8b3c4ce6c47ca185de98f25010e1,what removed shows size of organs quite well and renal facies?,opened dysmorphic body with all except kidneys,open,False,2682,294
+521,6cf5fe9064628b6090fa1f4b1547f228,what is present?,soft tissue,open,True,2576,295
+183,d66bc9ac8d987d52150fc498790e8408,what does this image show?,thyroid gland,open,True,2424,296
+365,5afde0bd8e5b59ba7b608f1b9bc778b3,what induce involution in baby with hyaline membrane disease?,stress,open,False,2469,297
+69,8e88617480e6ec960e1d45ca332f949d,what is present?,vasculature,open,True,2576,298
+40,5fb10b0f44837f3e372ab38b88e25c2f,what show preserved outlines with loss of nuclei?,the necrotic cells,open,False,2702,299

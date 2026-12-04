@@ -1,0 +1,20 @@
+{
+  "high": {
+    "M": 16,
+    "ef_construction": 100,
+    "ef": 200,
+    "hybrid_overlap_at5": 0.977
+  },
+  "medium": {
+    "M": 4,
+    "ef_construction": 10,
+    "ef": 200,
+    "hybrid_overlap_at5": 0.792
+  },
+  "low": {
+    "M": 2,
+    "ef_construction": 10,
+    "ef": 200,
+    "hybrid_overlap_at5": 0.454
+  }
+}

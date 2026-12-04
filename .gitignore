@@ -1,9 +1,9 @@
+# Secret: your OpenRouter API key lives here
 .env
 
+# Large generated files (recreated by main.py)
 data/*
-outputs/*
 !data/.gitkeep
-!outputs/.gitkeep
 
 # Python / editor clutter
 __pycache__/

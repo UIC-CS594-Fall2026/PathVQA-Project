@@ -1,0 +1,301 @@
+qid,question,answer,qtype,generic,condition,pred
+0,is hematologic present?,yes,yes/no,True,no_context,no
+1,"does mesothelioma show hand, gunshot entrance wound, intermediate range, powder burns freckling?",no,yes/no,False,no_context,no
+2,does granulomata slide show typical gangrene?,no,yes/no,False,no_context,no
+3,does polycystic disease show gout?,no,yes/no,False,no_context,no
+4,does the injurious stimulus illustrate the invasion of breast stroma and fat by nests and cords of tumor cells?,no,yes/no,False,no_context,yes
+5,does carcinomatosis show foam cell?,no,yes/no,False,no_context,no
+6,"does this image show kidney, renal papillary necrosis, acute?",yes,yes/no,False,no_context,no
+7,is cardiovascular present?,yes,yes/no,True,no_context,no
+8,is joints present?,yes,yes/no,True,no_context,no
+9,"does cryptosporidia show lymph nodes, nodular sclerosing hodgkins disease?",no,yes/no,False,no_context,no
+10,is joints present?,yes,yes/no,True,no_context,no
+11,is hematologic present?,yes,yes/no,True,no_context,no
+12,"does side show lymph nodes, nodular sclerosing hodgkins disease?",no,yes/no,False,no_context,no
+13,is adrenal present?,yes,yes/no,True,no_context,no
+14,is cranial artery present?,no,yes/no,False,no_context,unknown
+15,is female reproductive present?,yes,yes/no,True,no_context,no
+16,does sebaceous cyst show skin?,no,yes/no,False,no_context,yes
+17,are extremities present?,yes,yes/no,True,no_context,no
+18,"does this image show liver, early chronic passive congestion?",yes,yes/no,False,no_context,no
+19,does these end components of chromosome have a pentagonal or doughnut profile?,no,yes/no,False,no_context,Unknown profile type
+20,does this image show good example can tell even at this what the tumor is?,yes,yes/no,False,no_context,Uncertain diagnosis.
+21,is the superior vena cava invaded by the tumor?,yes,yes/no,False,no_context,no
+22,do a barely seen vascular mass extruding from occipital region of skull arms and legs appear too short has six digits?,yes,yes/no,False,no_context,yes
+23,is siamese twins present?,no,yes/no,False,no_context,no
+24,is hematologic present?,yes,yes/no,True,no_context,no
+25,is hepatobiliary present?,yes,yes/no,True,no_context,Unknown
+26,"does this great toe show brain, herpes encephalitis?",no,yes/no,False,no_context,no
+27,does pituitary show fixed tissue nice close-up view of cortical nodules?,no,yes/no,False,no_context,no
+28,is nervous present?,yes,yes/no,True,no_context,no
+29,is abdomen present?,yes,yes/no,True,no_context,no
+30,is hematologic present?,yes,yes/no,True,no_context,no
+31,is granulosa cell tumor easily seen?,no,yes/no,False,no_context,no
+32,does this image show fixed tissue hemorrhage hematoma in left adrenal of premature 30 week gestation gram infant lesion had ruptured causing 20 ml hemoperitoneum unusual lesion?,yes,yes/no,False,no_context,yes
+33,does this image show collapsed vertebral body with obvious gray tumor tissue adjacent?,yes,yes/no,False,no_context,no
+34,is the end of the long bone expanded in the region of epiphysis?,yes,yes/no,False,no_context,yes
+35,does this section show hashimoto 's thyroiditis?,no,yes/no,False,no_context,no
+36,does this image show right side atresia left was patent hemisection of nose?,yes,yes/no,False,no_context,no
+37,does this image show amyloidosis?,yes,yes/no,False,no_context,no
+38,is capillary present?,yes,yes/no,False,no_context,unknown
+39,is all the fat necrosis present?,no,yes/no,False,no_context,no
+40,does electron microscopy show koilocytes having abundant vacuolated cytoplasm and nuclear enlargement?,no,yes/no,False,no_context,yes
+41,is hematologic present?,yes,yes/no,True,no_context,no
+42,is meningioma present?,no,yes/no,False,no_context,no
+43,"does an opened peritoneal cavity cause by fibrous band strangulation show heart, fibrosis, chronic rheumatic heart disease?",no,yes/no,False,no_context,no
+44,does this image show kidneys in situ with other organs removed dramatic demonstration of size of kidneys?,yes,yes/no,False,no_context,no
+45,"does metastatic neuroblastoma show skin, petechial hemorrhages from patient with meningococcemia?",no,yes/no,False,no_context,no
+46,is onsumption of tobacco in india also seen in the wall?,no,yes/no,False,no_context,no
+47,does hilar cell tumor show organisms are easily evident?,no,yes/no,False,no_context,no
+48,"does spina bifida show chagas disease, acute, trypanasoma cruzi?",no,yes/no,False,no_context,no
+49,is myelomonocytic leukemia present?,no,yes/no,False,no_context,no
+50,is autopsy present?,no,yes/no,False,no_context,no
+51,is ovary invaded by the tumor?,no,yes/no,False,no_context,no
+52,is the pattern of staining of anti-centromere antibodies evident?,no,yes/no,False,no_context,Uncertain staining pattern.
+53,does this image show pemphigus vulgaris?,yes,yes/no,False,no_context,no
+54,does the surrounding lung show an irreversibly sickled cell in the center?,no,yes/no,False,no_context,no
+55,"does this image show lung, bronchitis and oxygen toxicity with hyaline membranes?",yes,yes/no,False,no_context,no
+56,is nervous present?,yes,yes/no,True,no_context,no
+57,is omphalocele present?,no,yes/no,False,no_context,no
+58,is teeth present?,no,yes/no,False,no_context,no
+59,is capillary present?,yes,yes/no,False,no_context,Unknown
+60,"does silver show oral dysplasia, neu?",no,yes/no,False,no_context,no
+61,does capillary show hashimoto 's thyroiditis?,no,yes/no,False,no_context,no
+62,is joints present?,yes,yes/no,True,no_context,no
+63,does fibrinous peritonitis show adrenal phaeochromocytoma?,no,yes/no,False,no_context,no
+64,is hemochromatosis present?,no,yes/no,False,no_context,no
+65,is anomalous origin present?,no,yes/no,False,no_context,no
+66,is malformed base present?,yes,yes/no,False,no_context,no
+67,is oral present?,yes,yes/no,True,no_context,no
+68,is this image present?,no,yes/no,False,no_context,no
+69,"does close-up of lesion show colon, amebic colitis?",no,yes/no,False,no_context,no
+70,is there narrowing of the lumen of coronary due to fully developed atheromatous plaque which has dystrophic calcification in its core?,yes,yes/no,False,no_context,yes
+71,is muscle present?,yes,yes/no,False,no_context,no
+72,is slices of liver and spleen typical tuberculous exudate is present on capsule of liver and spleen present?,no,yes/no,False,no_context,no
+73,is joints present?,yes,yes/no,True,no_context,no
+74,does apoptosis consist of condensation of nuclear chromatin and fragmentation of the cell into membrane-bound apoptotic bodies which are engulfed by macrophages?,yes,yes/no,False,no_context,yes
+75,is a fibrous capsule seen?,yes,yes/no,False,no_context,Unknown
+76,does feet show typical nodule cause not known at this time?,no,yes/no,False,no_context,unknown cause nodule
+77,is joints present?,yes,yes/no,True,no_context,no
+78,is nodule present?,no,yes/no,False,no_context,unknown
+79,is intraductal papillomatosis with apocrine metaplasia present?,no,yes/no,False,no_context,Unknown.
+80,is there beginning of reactive woven bone formation by the periosteum?,yes,yes/no,False,no_context,Uncertain.
+81,is prostate present?,yes,yes/no,True,no_context,no
+82,is aorta present?,no,yes/no,False,no_context,no
+83,"was the extensive subcutaneous fibrosis present in other areas within this wilms tumor, characterized by cells with hyperchromatic, pleomorphic nuclei, and an abnormal mitosis center of field?",no,yes/no,False,no_context,no
+84,does this image show close-up of cut surface of cervical myoma which is shown in relation to cervix and vagina?,yes,yes/no,False,no_context,no
+85,is slide present?,no,yes/no,False,no_context,no
+86,is testicle present?,yes,yes/no,False,no_context,no
+87,is hemorrhage associated with placental abruption present?,no,yes/no,False,no_context,yes
+88,is this image shows wrights typical present?,no,yes/no,False,no_context,no
+89,is immunostain for growth hormone present?,no,yes/no,False,no_context,Unknown
+90,is basilar skull fracture present?,yes,yes/no,False,no_context,no
+91,are the left ventricle and left atrium shown on the right in this four-chamber view of the heart?,yes,yes/no,False,no_context,no
+92,"does sectioned surface show circumscribed, dark tan, haemorrhagic and necrotic tumour?",yes,yes/no,False,no_context,yes
+93,do left side lose their cell membrane further during passage through the spleen?,no,yes/no,False,no_context,no
+94,is polycystic disease present?,no,yes/no,False,no_context,no
+95,is close-up of lesion present?,no,yes/no,False,no_context,no
+96,is hemorrhage in newborn present?,no,yes/no,False,no_context,no
+97,does this image show gout?,yes,yes/no,False,no_context,no
+98,does gangrene toe in infant stain gram negative bacteria?,no,yes/no,False,no_context,no
+99,does this image show necrotic central mass with thin fibrous capsule not all that typical 91yo?,yes,yes/no,False,no_context,no
+100,is the gallbladder mucosa infiltrated by chronic inflammatory cells?,yes,yes/no,False,no_context,yes
+101,"does this image show esophagus, herpes, ulcers?",yes,yes/no,False,no_context,no
+102,does amyloid represent cell cycle for labile cells?,no,yes/no,False,no_context,no
+103,does sacrococcygeal teratoma show hemolytic disease of newborn?,no,yes/no,False,no_context,no
+104,is tuberculous peritonitis present?,no,yes/no,False,no_context,no
+105,"does bone, skull show squamous metaplasia, renal pelvis due to nephrolithiasis?",no,yes/no,False,no_context,no
+106,is photo bloody?,yes,yes/no,False,no_context,no
+107,does papillary intraductal adenocarcinoma show vasculitis?,no,yes/no,False,no_context,no
+108,does this image show normal breast?,yes,yes/no,False,no_context,no
+109,is normal immature infant present?,no,yes/no,False,no_context,no
+110,are trophic changes present?,no,yes/no,False,no_context,Unknown
+111,does angiogram show parathyroid adenoma?,no,yes/no,False,no_context,no
+112,is atypical appearing immunoblastic cells near splenic arteriole man present?,no,yes/no,False,no_context,yes
+113,is chest and abdomen slide present?,no,yes/no,False,no_context,no
+114,does myocardium show fixed tissue but good color gland not recognizable as such?,no,yes/no,False,no_context,no
+115,is siamese twins present?,yes,yes/no,False,no_context,no
+116,is umbilical cord present?,no,yes/no,False,no_context,Unknown
+117,does digital infarcts bacterial endocarditis show cut surface?,no,yes/no,False,no_context,yes
+118,does this image show opened scalp to show small cranium inside of boggy edematous scalp?,yes,yes/no,False,no_context,no
+119,does the breast show a tumour extending up to nipple and areola?,yes,yes/no,False,no_context,no
+120,is coronary artery present?,no,yes/no,False,no_context,no
+121,is thymoma present?,yes,yes/no,False,no_context,no
+122,is adrenal present?,yes,yes/no,True,no_context,no
+123,is natural color present?,no,yes/no,False,no_context,no
+124,is liver present?,no,yes/no,True,no_context,no
+125,is close-up excellent example of interosseous muscle atrophy present?,no,yes/no,False,no_context,no
+126,"does this image show liver, cholestasis and cirrhosis in a patient with cystic fibrosis?",yes,yes/no,False,no_context,no
+127,is esophagus present?,no,yes/no,False,no_context,no
+128,does this image show med alcian blue with apparently eosin counterstain enlarged villus with many macrophages source?,yes,yes/no,False,no_context,Enlarged villus with macrophages
+129,is tuberculosis present?,no,yes/no,True,no_context,no
+130,are the amyloid deposits seen mainly in the glomerular capillary tuft?,yes,yes/no,False,no_context,yes
+131,does postpartum show acute pancreatitis?,no,yes/no,False,no_context,no
+132,is marfans syndrome present?,no,yes/no,False,no_context,no
+133,does hilar cell tumor show excellent showing lesion just beneath epidermis with pigmented and non-pigmented cells?,no,yes/no,False,no_context,no
+134,is hepatobiliary present?,yes,yes/no,True,no_context,unknown
+135,does a peripheral blood smear show a hyper-segmented neutrophil with a six-lobed nucleus?,yes,yes/no,False,no_context,yes
+136,do the squamous cells show superficial invasive islands of malignant cells in the subepithelial soft tissues?,no,yes/no,False,no_context,no
+137,is fracture present?,no,yes/no,False,no_context,no
+138,does this image show childs hands with obvious clubbing?,yes,yes/no,False,no_context,no
+139,does epithelial crowding produce a serrated architecture when glands are cut in cross-section?,yes,yes/no,False,no_context,yes
+140,"are there large number of malignant cells scattered singly or in small clusters having characteristic cytoplasmic vacuoles, nuclear hyperchromasia and prominent nucleoli?",yes,yes/no,False,no_context,yes
+141,"does metastatic melanoma show brain, cryptococcal meningitis?",no,yes/no,False,no_context,no
+142,does hepatobiliary show traumatic ulcer?,no,yes/no,False,no_context,no
+143,is liver present?,yes,yes/no,True,no_context,no
+144,does this image show lymphocytic infiltrate on peritoneal surface?,yes,yes/no,False,no_context,yes
+145,is vasculature present?,yes,yes/no,True,no_context,Unknown
+146,does this image show close-up tumor is shown well?,yes,yes/no,False,no_context,uncertain
+147,is the bone expanded externally due to a gelatinous tumour?,yes,yes/no,False,no_context,no
+148,"are the commissures not fused, as in rheumatic aortic valve stenosis?",yes,yes/no,False,no_context,yes
+149,is inflamed exocervix present?,no,yes/no,False,no_context,Unknown
+150,what does this image show?,childs hands with obvious clubbing,open,True,no_context,Unknown pathology.
+151,how is diffuse hyperplasia of the adrenal gland contrasted?,with a normal adrenal gland,open,False,no_context,Increased adrenal size.
+152,what does the coarsely nodular gland contain?,areas of fibrosis and cystic change,open,False,no_context,Glandular tissue or secretions.
+153,what shows lobulated mass with bluish cartilaginous hue infiltrating the soft tissues?,sectioned surface,open,False,no_context,Chondrosarcoma
+154,why does this image show gram negative septicemia?,due to scalp electrode in a neonate,open,False,no_context,Bacterial infection evidence.
+155,what does this image show?,heart,open,True,no_context,Unknown pathology.
+156,what does this image show?,typical lesion case associated with widespread vasculitis,open,True,no_context,Unknown pathology.
+157,what is present?,vasculature,open,True,no_context,Unknown pathology.
+158,what were grossly hemorrhagic and shrunken at autopsy?,the adrenal glands,open,False,no_context,Hemorrhagic organs.
+159,"what had metastases to lungs, pleura, liver and regional nodes?",carcinoma,open,False,no_context,Malignant tumor.
+160,what is present?,gangrene,open,True,no_context,Unknown pathology.
+161,what show birefringence?,the congophilic areas,open,False,no_context,Polarized light microscopy.
+162,what do renal tubules and glomeruli show?,typical coagulative necrosis,open,False,no_context,Renal pathology features.
+163,what is present?,eye,open,True,no_context,Unknown pathology.
+164,what is present?,respiratory,open,True,no_context,Unknown pathology.
+165,what is present?,hepatobiliary,open,True,no_context,Unknown pathology.
+166,what is present?,cardiovascular,open,True,no_context,Unknown pathology.
+167,what is present?,respiratory,open,True,no_context,Unknown pathology.
+168,what is present?,respiratory,open,True,no_context,Unknown pathology features.
+169,what does this image show?,lung,open,True,no_context,Unknown pathology.
+170,where is diagrammatic representation of three forms of arteriolosclerosis seen?,in hypertension,open,False,no_context,Textbook or literature.
+171,what shows caseating epithelioid cell granulomas in the intestinal wall?,microscopy of intestine,open,False,no_context,Tuberculosis
+172,what does this image show?,x-ray infant t12 lesion,open,True,no_context,Unknown pathology.
+173,what is present?,cardiovascular,open,True,no_context,Unknown pathology.
+174,where is this?,oral,open,True,no_context,Unknown location.
+175,what is present?,hypopharynx,open,True,no_context,Unknown pathology.
+176,where is this from?,gastrointestinal system,open,True,no_context,Unknown origin.
+177,what is present?,uterus,open,True,no_context,Unknown pathology.
+178,what is present?,larynx,open,True,no_context,Unknown pathology.
+179,what is present?,cardiovascular,open,True,no_context,Unknown pathology.
+180,what are present?,extremities,open,True,no_context,Not enough information.
+181,where is this?,heart,open,True,no_context,Unknown location.
+182,what is present?,cardiovascular,open,True,no_context,Unknown pathology.
+183,what is present?,adrenal,open,True,no_context,Unknown pathology.
+184,what is present?,metastatic carcinoma,open,True,no_context,Unknown pathology features.
+185,what is present?,hepatobiliary,open,True,no_context,Unknown pathology features.
+186,what is present?,female reproductive,open,True,no_context,Unknown pathology.
+187,what is discernible in this photomicrograph?,little residual cortical architecture,open,False,no_context,Unknown features.
+188,what is due to the presence of melanin?,the dark color of the tumor nodules,open,False,no_context,Pigmentation
+189,where is this part in?,spleen,open,True,no_context,Unknown location.
+190,where is this area in the body?,breast,open,True,no_context,Unknown location.
+191,where is the dead cell seen?,in singles,open,False,no_context,Not applicable.
+192,"why does this image show kidney, thickened and hyalinized basement membranes?",due to diabetes mellitus pas,open,False,no_context,Diabetic nephropathy.
+193,where is this?,oral,open,True,no_context,Unknown location.
+194,what is present?,gastrointestinal,open,True,no_context,Unknown pathology features.
+195,what is present?,benign cystic teratoma,open,True,no_context,Unknown pathology.
+196,what is present?,kidney,open,True,no_context,Unknown pathology features.
+197,what is present?,siamese twins,open,True,no_context,Unknown pathology.
+198,what is present?,gastrointestinal,open,True,no_context,Unknown pathology.
+199,where is this?,lung,open,True,no_context,Unknown location.
+200,where is this?,lung,open,True,no_context,Unknown location
+201,what does this image show?,pituitary,open,True,no_context,Unable to determine.
+202,what does this image show?,breast cancer metastasis to lung,open,True,no_context,Unknown pathology.
+203,what is present?,cardiovascular,open,True,no_context,Unknown pathology features.
+204,what is present?,metastatic carcinoma,open,True,no_context,Unknown pathology features.
+205,how is sectioned femur lesion distal end example?,excellent,open,False,no_context,Bone lesion analysis
+206,what shows cut surface with fish flesh appearance and extensive necrosis very good for illustrating appearance of a sarcoma?,this section showing liver tumor mass in hilar area tumor,open,False,no_context,Fish flesh appearance
+207,what is present?,liver,open,True,no_context,Unknown pathology features.
+208,what is present of kidneys?,polycystic disease,open,False,no_context,Kidney pathology.
+209,what shows a tumour extending up to nipple and areola?,breast,open,False,no_context,Invasive breast carcinoma.
+210,what is this it looks like?,sure what,open,False,no_context,Uncertain pathology type.
+211,what is present?,liver,open,True,no_context,Unknown pathology.
+212,what does this image show?,lateral view of head typical example,open,True,no_context,Unable to determine.
+213,what is present?,metastatic carcinoma,open,True,no_context,Unknown pathology.
+214,what is diffuse hyperplasia of the adrenal gland contrasted with?,a normal adrenal gland,open,False,no_context,Adrenal cortical adenoma
+215,what is present?,mixed mesodermal tumor,open,True,no_context,Unknown findings.
+216,what is present?,oral,open,True,no_context,Unknown pathology.
+217,where is this part in the figure?,endocrine system,open,True,no_context,Not applicable.
+218,what is present?,endocrine,open,True,no_context,Unknown pathology.
+219,what begins as a focus of microabscess in a vascular loop in the marrow which expands to stimulate?,process,open,False,no_context,Granuloma formation
+220,what is present?,metastatic carcinoma,open,True,no_context,Unknown pathology.
+221,"what is characterized by vasodilation, congestion, and edema?",the immediate reaction,open,False,no_context,Inflammation
+222,"what is entrapped in a dense, onion-skin concentric scar?",a bile duct undergoing degeneration,open,False,no_context,Fibrous tissue
+223,how does this image show intimal smooth muscle cells?,with lipid in cytoplasm and precipitated lipid in interstitial space,open,False,no_context,Not applicable.
+224,what does this image show?,wernicke 's encephalopathy,open,True,no_context,Unknown pathology.
+225,what does this image show?,incisive canal cyst nasopalatien duct cyst,open,True,no_context,Unable to determine.
+226,what is present?,cardiovascular,open,True,no_context,Unknown pathology.
+227,what is present?,cardiovascular,open,True,no_context,Unknown pathology.
+228,what is there?,moderate microcytosis and hypochromia,open,False,no_context,Unknown pathology.
+229,what is expanded in the region of epiphysis?,end of the long bone,open,False,no_context,Epiphyseal cartilage
+230,what is a thymus?,this,open,False,no_context,Lymphoid organ in chest.
+231,what is present?,vasculature,open,True,no_context,Unknown pathology findings.
+232,what is present?,gastrointestinal,open,True,no_context,Unknown pathology.
+233,what does this image show?,ulcerations,open,True,no_context,Unable to determine.
+234,where is this mage from?,capillary,open,False,no_context,Unknown origin.
+235,what is present?,hepatobiliary,open,True,no_context,Unknown pathology.
+236,how does opened muscle psoa color large ovoid typical sarcoma?,natural,open,False,no_context,Not applicable.
+237,what is present?,muscle,open,True,no_context,Unknown pathology features.
+238,where is this?,nervous,open,True,no_context,Unknown location.
+239,what is invaded by the tumor?,the superior vena cava,open,False,no_context,Surrounding tissues.
+240,where is this from?,female reproductive system,open,True,no_context,Unknown origin.
+241,what does this image show?,case of peritonitis slide illustrates pus from the peritoneal cavity,open,True,no_context,Unknown pathology.
+242,what is tumor well shown gross?,slide,open,False,no_context,Tumor visibility.
+243,what is present?,gastrointestinal,open,True,no_context,Unknown pathology features.
+244,what is present?,malignant lymphoma,open,True,no_context,Unknown pathology features.
+245,what does this image show?,organism,open,True,no_context,Unable to determine.
+246,where is this?,urinary,open,True,no_context,Unknown location.
+247,what is present?,cardiovascular,open,True,no_context,Unknown pathology.
+248,where is this?,oral,open,True,no_context,Unknown location.
+249,what does this image show?,cervix,open,True,no_context,Unable to determine.
+250,"what has inflammatory cell infiltrate, newly formed blood vessels and young fibrous tissue in loose matrix?",active granulation tissue,open,False,no_context,Granulation tissue
+251,what does the wall of the artery show with protein deposition and inflammation?,a circumferential bright pink area of necrosis,open,False,no_context,Vascular disease.
+252,what is present?,metastatic carcinoma,open,True,no_context,Unknown pathology features.
+253,what is delineated from the residual normocellular gland on the upper right in this low-power view?,a solitary hypercellular adenoma,open,False,no_context,Residual normocellular gland
+254,what is present?,gastrointestinal,open,True,no_context,Unknown pathology.
+255,what does this image show?,pituitary,open,True,no_context,Unknown pathology.
+256,what does this image show?,heart,open,True,no_context,Unable to determine.
+257,what had adrenal of premature 30 week gestation gram infant lesion ruptured causing hemoperitoneum?,20,open,False,no_context,Adrenal hemorrhage.
+258,where is this part in?,spleen,open,True,no_context,Unknown location.
+259,what is present?,nervous,open,True,no_context,Unknown pathology features.
+260,what is present?,ovary,open,True,no_context,Unknown pathology.
+261,what is present?,endocrine,open,True,no_context,Unknown pathology.
+262,what does this image show?,spleen,open,True,no_context,Unknown pathology.
+263,what replaced most of the right hepatic lobe in a noncirrhotic liver?,neoplasm,open,False,no_context,Hepatocellular carcinoma
+264,what stain gram negative bacteria?,gram,open,False,no_context,Gram stain
+265,what is present?,endocrine,open,True,no_context,Unknown pathology features.
+266,what is present?,notochord,open,True,no_context,Unknown pathology.
+267,what does this image show?,tunica propria granulomas,open,True,no_context,Unknown pathology.
+268,what is present?,capillary,open,True,no_context,Unknown pathology features.
+269,what contains areas of fibrosis and cystic change?,the coarsely nodular gland,open,False,no_context,Fibrocystic disease
+270,what does this image show?,islet cell carcinoma,open,True,no_context,Unable to determine.
+271,what is present?,female reproductive,open,True,no_context,Unknown pathology.
+272,what is present?,hand,open,True,no_context,Unknown pathology features.
+273,what shows complete replacement of virtually all glomeruli by blue-staining collagen?,a masson trichrome preparation,open,False,no_context,Collagenous glomerulopathy
+274,what is present?,female reproductive,open,True,no_context,Unknown pathology.
+275,what does this image show?,chancroid,open,True,no_context,Unknown pathology.
+276,where is this?,urinary,open,True,no_context,Unknown location.
+277,what is present?,female reproductive,open,True,no_context,Unknown pathology.
+278,what do the glomeruli show?,periglomerular fibrosis,open,False,no_context,Not available.
+279,what is present?,sickle cell disease,open,True,no_context,Unknown pathology.
+280,"what is congestive heart failure , left?",ventricular dilatation,open,False,no_context,Heart failure symptoms.
+281,what is present?,thyroid,open,True,no_context,Unknown pathology.
+282,what is present?,respiratory,open,True,no_context,Unknown pathology.
+283,where is this?,lung,open,True,no_context,Unknown location.
+284,"what is there, especially around small blood vessels in the interstitium?",patchy myocardial fibrosis,open,False,no_context,Inflammatory cells.
+285,what does this image show?,adrenal phaeochromocytoma,open,True,no_context,Unknown pathology.
+286,where is this?,pancreas,open,True,no_context,Unknown location.
+287,what are many thick-walled dilated cavities with?,cartilaginous wall,open,False,no_context,Fluid or necrotic tissue
+288,what shows clubbing?,this great toe,open,False,no_context,Digital clubbing
+289,where is this?,urinary,open,True,no_context,Unknown location.
+290,what is composed of fibrous plaques?,aorta with mild atherosclerosis,open,False,no_context,Fibromatosis
+291,how is nice example lymphocyte depleted area?,medullary,open,False,no_context,Lymphocyte depletion.
+292,what is present?,female reproductive,open,True,no_context,Unknown pathology.
+293,what are seen?,intraductal lesions,open,False,no_context,Unknown findings.
+294,what removed shows size of organs quite well and renal facies?,opened dysmorphic body with all except kidneys,open,False,no_context,Renal imaging techniques
+295,what is present?,soft tissue,open,True,no_context,Unknown pathology.
+296,what does this image show?,thyroid gland,open,True,no_context,Unknown pathology.
+297,what induce involution in baby with hyaline membrane disease?,stress,open,False,no_context,Surfactant therapy.
+298,what is present?,vasculature,open,True,no_context,Unknown pathology.
+299,what show preserved outlines with loss of nuclei?,the necrotic cells,open,False,no_context,Necrotic tissue
