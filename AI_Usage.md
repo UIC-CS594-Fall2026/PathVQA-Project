@@ -2,11 +2,7 @@
 
 ## Tools
 
-| Tool | Model | Used for |
-|---|---|---|
-| Claude (claude.ai) | Claude Opus | Concept explanations, design discussions, code, debugging, result interpretation, documentation |
-
-Note: PLIP (embeddings) and gpt-4o-mini via OpenRouter (answer generation) are **components of the system**, not tools used to develop it.
+Claude Opus was used for concept explanations, design discussions, debugging, result interpretation, and documentation 
 
 ## Project Evolution
 
@@ -29,4 +25,3 @@ Note: PLIP (embeddings) and gpt-4o-mini via OpenRouter (answer generation) are *
 | Dec | Git and setup | Explained cloning, tagging, committing and `.gitignore` | `.gitignore` | I ran all git commands myself |
 | Dec | Results and documentation | Interpreted the new results and shortened the README | `README.md`, `AI_USAGE.md` | Reviewed the final wording |
 
-All experiments were run by me, and I chose what to report.
