@@ -1,5 +1,9 @@
 # PathVQA RAG: Pathology Visual Question Answering with a Vector Database
 
+**Done by:** Angela Santhosh George
+
+---
+
 **Research Question.** If an LLM cannot see a pathology image, does giving it
 question/answer pairs from *similar* images help it answer questions about the new
 image? Which way of finding "similar" works best: by image, by text, or both? And how
@@ -226,3 +230,9 @@ recall@10 ≥ 0.95.
   (exact match plus a hand-written synonym table), with no expert review.
 - **Small databases.** 2,599 vectors for the main pipeline and up to 99,000 in the scaling
   study, below the millions where HNSW is usually expected to beat IVF. Timings come from one laptop.
+
+---
+
+## 6. AI Usage
+
+The use of AI tools in this project is documented in [AI_Usage.md](AI_Usage.md).
