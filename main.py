@@ -12,10 +12,10 @@ STEPS = [
     "embed",         # 2. PLIP vectors, remove near-duplicates
     "index_study",   # 3. exact vs HNSW vs IVF
     "retrieval",     # 4. Chroma database + retrieval metrics
-    "generation",    # 5. ask the LLM (costs API credits)
+    "generation",    # 5. ask the LLM
     "scoring",       # 6. score answers, tables and plots
-    "embed_large",   # 7. PLIP vectors for 100k NCT images (run by name only)
-    "index_scaling", # 8. exact vs HNSW vs IVF at growing sizes (run by name only)
+    "embed_large",   # 7. PLIP vectors for 100k NCT images
+    "index_scaling", # 8. exact vs HNSW vs IVF at growing sizes
 ]
 DEFAULT_STEPS = STEPS[:6]
 
